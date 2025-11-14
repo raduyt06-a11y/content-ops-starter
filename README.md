@@ -1,74 +1,116 @@
-# Content Ops Starter
+# Dezastrul de la Fukushima - Platformă Educațională
 
-![Content Ops Starter](https://assets.stackbit.com/docs/content-ops-starter-thumb.png)
+Platformă web educațională în limba română despre dezastrul nuclear de la Fukushima Daiichi din martie 2011.
 
-Netlify starter that's made for customization with a flexible content model, component library, [visual editing](https://docs.netlify.com/visual-editor/overview/) and [Git Content Source](https://docs.netlify.com/create/content-sources/git/).
+## Caracteristici
 
-**⚡ View demo:** [https://content-ops-starter.netlify.app/](https://content-ops-starter.netlify.app/)
+### 📚 Conținut Educațional
+- **Pagina Principală**: Prezentare generală a dezastrului și repere cheie
+- **Istoric**: Cronologie detaliată a evenimentelor din 11-15 martie 2011
+- Informații despre cutremur, tsunami și criza nucleară
+- Consecințe pe termen scurt și lung
+- Situația actuală și procesul de decontaminare
 
-## Table of Contents
+### 🤖 Asistent AI Integrat
+- Chatbot inteligent bazat pe Netlify Functions
+- Răspunde la întrebări despre Fukushima în limba română
+- Informații despre cauze, consecințe, tehnologie nucleară și impact global
 
-- [Deploying to Netlify](#deploying-to-netlify)
-- [Develop with Netlify Visual Editor Locally](#develop-with-netlify-visual-editor-locally)
-- [Building for production](#building-for-production)
-- [Setting Up Algolia Search](#setting-up-algolia-search)
-- [Next Steps](#next-steps)
-- [Support](#support)
+### 🎯 Quiz Interactiv
+- 10 întrebări cu răspunsuri multiple
+- Verificare instantanee a răspunsurilor
+- Scor final și feedback personalizat
+- Posibilitate de a relua quiz-ul
 
-## Deploying to Netlify
+## Tehnologii Utilizate
 
-If you click "Deploy to Netlify" button, it will create a new repo for you that looks exactly like this one, and sets that repo up immediately for deployment on Netlify.
+- **Next.js** - Framework React pentru site-ul static
+- **Netlify Functions** - Backend serverless pentru asistentul AI
+- **Markdown** - Gestionarea conținutului
+- **Tailwind CSS** - Styling
+- **Stackbit** - CMS pentru editarea vizuală
+
+## Structura Proiectului
+
+```
+/content/pages/
+  - index.md          # Pagina principală
+  - istoric.md        # Cronologie detaliată
+  - asistent.md       # Interfață chatbot AI
+  - quiz.md           # Quiz interactiv
+
+/netlify/functions/
+  - ai-assistant.js   # Funcție serverless pentru AI
+
+/content/data/
+  - header.json       # Configurare navigație
+  - footer.json       # Configurare footer
+  - site.json         # Configurare generală
+```
+
+## Dezvoltare Locală
+
+```bash
+# Instalare dependințe
+npm install
+
+# Pornire server de dezvoltare
+npm run dev
+
+# Sau cu Netlify CLI pentru funcții serverless
+netlify dev
+```
+
+Site-ul va fi disponibil la `http://localhost:3000` (sau `http://localhost:8888` cu Netlify CLI).
+
+## Deploy pe Netlify
+
+Site-ul este configurat pentru deploy automat pe Netlify:
+
+```bash
+# Build pentru producție
+npm run build
+```
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/content-ops-starter)
 
-## Develop with Netlify Visual Editor Locally
+## Conținut Educațional
 
-The typical development process is to begin by working locally. Clone this repository, then run `npm install` in its root directory.
+### Tematici Acoperite
+- Contextul geologic și seismic al Japoniei
+- Centrala nucleară Fukushima Daiichi
+- Cutremurul Tōhoku de magnitudine 9.1
+- Tsunami-ul devastator
+- Topirea nucleului în 3 reactoare
+- Exploziile de hidrogen
+- Evacuarea a peste 154,000 de persoane
+- Eliberarea de radiații
+- Impactul economic (200+ miliarde USD)
+- Procesul de decontaminare
+- Lecții pentru industria nucleară globală
 
-Run the Next.js development server:
+## Funcționalitate AI
 
-```txt
-cd content-ops-starter
-npm run dev
-```
+Asistentul AI poate răspunde la întrebări despre:
+- Cronologia evenimentelor
+- Aspecte tehnice ale accidentului
+- Consecințe umane și economice
+- Tehnologia reactoarelor nucleare
+- Sistemele de siguranță
+- Impactul asupra politicii energetice
+- Situația actuală
 
-Install the [Netlify Visual Editor CLI](https://www.npmjs.com/package/@stackbit/cli). Then open a new terminal window in the same project directory and run the Netlify visual editor dev server:
+## Dezvoltare cu Netlify Visual Editor
 
-```txt
+Pentru a dezvolta cu editorul vizual Netlify:
+
+```bash
 npm install -g @stackbit/cli
 stackbit dev
 ```
 
-This outputs your own Netlify visual editor URL. Open this, register, or sign in, and you will be directed to Netlify's visual editor for your new project.
+Acest lucru va deschide editorul vizual Netlify pentru proiectul tău.
 
-![Next.js Dev + Visual Editor Dev](https://assets.stackbit.com/docs/next-dev-stackbit-dev.png)
+## Licență
 
-## Building for production
-
-To build a static site for production, run the following command
-
-```shell
-npm run build
-```
-
-## Setting Up Algolia Search
-
-This starter includes Algolia search integration. To set it up:
-
-1. Create an [Algolia](https://www.algolia.com/) account
-2. Create a new application and index
-3. Set the following environment variables:
-   - `NEXT_PUBLIC_ALGOLIA_APP_ID` - Your Algolia application ID
-   - `NEXT_PUBLIC_ALGOLIA_SEARCH_API_KEY` - Your Algolia search-only API key
-   - `NEXT_PUBLIC_ALGOLIA_INDEX_NAME` - Your index name
-
-## Next Steps
-
-Here are a few suggestions on what to do next if you're new to Netlify visual editor:
-
-- Learn [Netlify visual editor overview](https://docs.netlify.com/visual-editor/visual-editing/)
-- Check [Netlify visual editor reference documentation](https://visual-editor-reference.netlify.com/)
-
-## Support
-
-If you get stuck along the way, get help in our [support forums](https://answers.netlify.com/).
+Acest proiect este o platformă educațională cu scop informativ, bazată pe Netlify Content Ops Starter.
