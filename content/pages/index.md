@@ -4,40 +4,26 @@ slug: /
 sections:
   - type: GenericSection
     title:
-      text: Unblock your team boost your time to production
+      text: Dezastrul Nuclear de la Fukushima
       color: text-dark
       type: TitleBlock
-    subtitle: Subtitle goes here
+    subtitle: Învață despre evenimentele din 2011
     text: >
-      A Netlify Create website is a git repo that you own. Every code commit is
-      instantly reflected in the visual editor and since every visual edit is a
-      git commit, git workflows and collaboration just work.
+      Explorează cronologia completă a dezastrului nuclear de la Fukushima din 2011,
+      cu un asistent AI interactiv care poate răspunde la întrebările tale și un quiz
+      educațional pentru a-ți testa cunoștințele.
     actions:
-      - label: Get started
+      - label: Explorează
         altText: ''
-        url: /
+        url: /fukushima
         showIcon: false
         icon: arrowRight
         iconPosition: right
         style: secondary
         elementId: ''
         type: Button
-      - label: See Tutorials
-        altText: ''
-        url: /
-        showIcon: true
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-        elementId: ''
-        type: Link
-    media:
-      url: /images/main-hero.svg
-      altText: Unblock your team boost your time to production preview
-      elementId: ''
-      type: ImageBlock
     badge:
-      label: This is a badge
+      label: Educație
       color: text-primary
       type: Badge
     elementId: ''
@@ -45,7 +31,7 @@ sections:
     styles:
       self:
         alignItems: center
-        flexDirection: row
+        flexDirection: col
         padding:
           - pt-16
           - pl-16
@@ -739,9 +725,8 @@ sections:
     colors: bg-light-fg-dark
     type: GenericSection
 seo:
-  metaTitle: Home - Demo site
-  metaDescription: This demo site is built with Netlify Create.
-  socialImage: /images/main-hero.jpg
+  metaTitle: Dezastrul de la Fukushima - Istoric și Educație
+  metaDescription: Învață despre dezastrul nuclear de la Fukushima din 2011. Conține cronologie completă, asistent AI interactiv și quiz educațional în limba română.
   type: Seo
 type: PageLayout
 ---
